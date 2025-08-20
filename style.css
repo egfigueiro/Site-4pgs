@@ -1,0 +1,82 @@
+:root {
+    --primary-color: #004d40;
+    --secondary-color: #2e7d32;
+    --background-color: #e8f5e9;
+    --text-color: #333;
+    --card-background: #fff;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+
+header {
+    background-color: var(--primary-color);
+    color: #fff;
+    text-align: center;
+    padding: 2.5em 0;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+h1, h2 {
+    font-family: 'Merriweather', serif;
+    color: var(--primary-color);
+}
+
+header h1 {
+    color: #fff;
+    margin: 0;
+    font-size: 2.5em;
+}
+
+main {
+    max-width: 960px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+.card {
+    background-color: var(--card-background);
+    margin-bottom: 30px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+.versiculo {
+    border-left: 4px solid var(--secondary-color);
+    padding-left: 15px;
+    margin-bottom: 20px;
+}
+
+.versiculo h3 {
+    color: var(--secondary-color);
+    margin-top: 0;
+}
+
+footer {
+    text-align: center;
+    padding: 1.5em 0;
+    background-color: var(--primary-color);
+    color: #fff;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
